@@ -1,7 +1,6 @@
 package com.faria.sale.adapters.out;
 
 import com.faria.sale.adapters.out.repository.SaleRepository;
-import com.faria.sale.adapters.out.repository.entity.SaleEntity;
 import com.faria.sale.adapters.out.repository.mapper.SaleEntityMapper;
 import com.faria.sale.application.core.domain.Sale;
 import com.faria.sale.application.ports.out.SaveSaleOutputPort;
